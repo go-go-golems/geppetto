@@ -15,7 +15,7 @@ require (
 	github.com/go-go-golems/logcopter v0.1.1
 	github.com/go-go-golems/sanitize v0.0.2
 	github.com/google/generative-ai-go v0.20.1
-	github.com/huandu/go-clone v1.7.2
+	github.com/huandu/go-clone v1.8.0
 	github.com/invopop/jsonschema v0.14.0
 	github.com/mattn/go-sqlite3 v1.14.42
 	github.com/pkg/errors v0.9.1
